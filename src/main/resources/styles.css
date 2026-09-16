@@ -1,0 +1,30 @@
+.root {
+	-fx-background-color: #FFC386;
+	
+}
+
+
+.label {
+	-fx-text-fill: #ffffff;
+	
+}
+
+#mLayOut {
+
+	-fx-spacing: 30px
+}
+
+
+#panelTop {
+
+	-fx-padding: 30px 0px 50px 0px;
+
+
+}
+
+#panelBottom {
+	-fx-spacing: 30px
+}
+
+
+
